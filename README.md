@@ -10,6 +10,7 @@
 MPA_QL/
   config.yaml              # experiment / algorithm defaults
   load_config.py           # yaml -> algorithm kwargs
+  requirements.txt         # Python deps
   mpa_ql/                  # MPA_QL(for CEC), multi_MPA_QL(for multi-UAV)
   env/
     multi_uav/             # CostFunction, scenario.py, scenario_example.json
